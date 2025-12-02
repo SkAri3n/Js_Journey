@@ -1,0 +1,14 @@
+{
+  "name": "classroom-js-project",
+  "version": "1.0.0",
+  "description": "A JavaScript project for classroom exercises and demonstrations.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {}
+}
